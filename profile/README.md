@@ -4,7 +4,7 @@
 
 Workspace is a new desktop for Linux. You choose how it looks and works: start with a layout you know, such as a dock or a taskbar, or put your own bar together piece by piece. Windows can tile or float, and every workspace can have its own layout.
 
-**It is coming soon.** The code is already public, and the first alpha is on its way. [See what it can do](https://workspacedesktop.org)
+**You can try the first alpha now.** It is an early version, so expect bugs. [See what it can do](https://workspacedesktop.org) or [install Workspace](https://workspacedesktop.org/install)
 
 ## Filespace
 
